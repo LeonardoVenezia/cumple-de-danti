@@ -1,0 +1,60 @@
+/* App styles */
+.birthday-app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--bg);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.scanner-container {
+  text-align: center;
+  max-width: 400px;
+}
+.input-section {
+  margin: 1rem 0;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+.guest-input {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+.scan-button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.video-fullscreen {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  z-index: 999;
+  background: #000;
+  overflow: hidden;
+}
+.camera-feed,
+.scanner-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.camera-feed {
+  transform: scaleX(-1);
+}
+.scanner-overlay {
+  mix-blend-mode: screen;
+  z-index: 1;
+  /* The MP4 has letterbox bars baked in, scale past them */
+  transform: scale(1.6);
+}
+.welcome-message {
+  margin-top: 1rem;
+  font-weight: bold;
+}
