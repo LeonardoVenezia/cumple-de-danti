@@ -138,8 +138,12 @@ function App() {
       )}
 
       {audioUrl && !isScanning && (
-        <div className="welcome-message">
-          <p>¡Reproduciendo audio de bienvenida!</p>
+        <div className="welcome-screen">
+          <svg className="checkmark-svg" viewBox="0 0 100 100">
+            <circle className="checkmark-circle" cx="50" cy="50" r="44" />
+            <path className="checkmark-path" d="M28 53l14 14 30-30" />
+          </svg>
+          <p className="welcome-text">Acceso Autorizado</p>
         </div>
       )}
     </div>

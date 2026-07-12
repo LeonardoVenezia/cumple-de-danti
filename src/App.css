@@ -54,7 +54,58 @@
   /* The MP4 has letterbox bars baked in, scale past them */
   transform: scale(1.6);
 }
-.welcome-message {
-  margin-top: 1rem;
-  font-weight: bold;
+.welcome-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  text-align: center;
+}
+.checkmark-svg {
+  width: 120px;
+  height: 120px;
+}
+.checkmark-circle {
+  fill: none;
+  stroke: #22c55e;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 300;
+  stroke-dashoffset: 300;
+  animation: draw-circle 0.4s ease-out forwards;
+}
+.checkmark-path {
+  fill: none;
+  stroke: #22c55e;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: draw-check 0.35s ease-out 0.35s forwards;
+}
+@keyframes draw-circle {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes draw-check {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.welcome-text {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #22c55e;
+  letter-spacing: 0.05em;
+  opacity: 0;
+  animation: fade-in 0.5s ease-out 0.7s forwards;
+}
+@keyframes fade-in {
+  to {
+    opacity: 1;
+  }
 }
