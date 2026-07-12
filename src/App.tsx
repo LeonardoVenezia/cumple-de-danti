@@ -8,9 +8,10 @@ type Guest = {
   genero: 'm' | 'f'
 }
 function buildText(guest: Guest): string {
-  const bienvenido = guest.genero === 'm' ? 'Bienvenido' : 'Bienvenida'
-  const doctor = guest.genero === 'm' ? 'Doctor' : 'Doctora'
-  return `${bienvenido} ${doctor} ${guest.nombre}, ¡que disfrutes la fiesta!`
+  const bienvenido = guest.genero === 'm' ? 'Bienvenido profesor' : 'Bienvenida profesora'
+  const lo = guest.genero === 'm' ? 'lo' : 'la'
+  // const doctor = guest.genero === 'm' ? 'Doctor' : 'Doctora'
+  return `${bienvenido} ${guest.nombre}, El doctor Dante y los pequeños científicos ${lo} están esperando.`
 }
 
 function App() {
@@ -59,7 +60,7 @@ function App() {
           body: JSON.stringify({
             model: 'speech-02-turbo',
             text: buildText(selectedGuest),
-            voice_setting: { voice_id: 'Friendly_Person', speed: 1.0, vol: 1.0, pitch: 1.0 },
+            voice_setting: { voice_id: 'moss_audio_43d0ce11-7d53-11f1-83ef-8afcbb8b5b5c', speed: 1.0, vol: 1.0, pitch: 1.0 },
             emotion: 'happy'
           })
         })

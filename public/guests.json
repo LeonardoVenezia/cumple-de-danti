@@ -25,8 +25,8 @@
   },
   {
     "id": 4,
-    "nombre": "Oli",
-    "genero": "f",
+    "nombre": "Oliver",
+    "genero": "m",
     "comentario": "",
     "padre": { "nombre": "Martín", "comentario": "" },
     "madre": { "nombre": "Florencia", "comentario": "" }
@@ -57,7 +57,7 @@
   },
   {
     "id": 8,
-    "nombre": "Salva",
+    "nombre": "Salvador",
     "genero": "m",
     "comentario": "",
     "padre": { "nombre": "Pablo", "comentario": "" },
@@ -81,7 +81,7 @@
   },
   {
     "id": 11,
-    "nombre": "Tobi",
+    "nombre": "Tobias",
     "genero": "m",
     "comentario": "",
     "padre": { "nombre": "Nicolás", "comentario": "" },
@@ -97,7 +97,7 @@
   },
   {
     "id": 13,
-    "nombre": "Caye",
+    "nombre": "Cayetana",
     "genero": "f",
     "comentario": "",
     "padre": { "nombre": "Leandro", "comentario": "" },
